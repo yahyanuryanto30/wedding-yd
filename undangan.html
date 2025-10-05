@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>YD - Wedding</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;600;700&family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- Loading Screen -->
+    <div id="loading-screen">
+      <div class="loading-content">
+        <div class="loading-ring"></div>
+        <h2>Loading...</h2>
+      </div>
+    </div>
+
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+      <div class="nav-container">
+        <div class="nav-logo">
+          <i class="fas fa-heart"></i>
+          <span>Wedding Invitation</span>
+        </div>
+        <div class="nav-menu">
+          <a href="#home" class="nav-link">Home</a>
+          <a href="#couple" class="nav-link">Couple</a>
+          <a href="#gallery" class="nav-link">Gallery</a>
+          <a href="#event" class="nav-link">Event</a>
+          <a href="#rsvp" class="nav-link">RSVP</a>
+        </div>
+        <div class="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="hero-background">
+        <div class="floating-hearts">
+          <div class="heart"></div>
+          <div class="heart"></div>
+          <div class="heart"></div>
+          <div class="heart"></div>
+          <div class="heart"></div>
+        </div>
+      </div>
+      <div class="hero-content">
+        <div class="hero-text">
+          <div class="hero-title text-reveal">Selamat Menempuh Hidup Baru</div>
+          <div class="couple-names">
+            <h2 class="groom-name">Yahya NurYanto & Septi Umi fadilla</h2>
+          </div>
+          <p class="hero-date">12 oktober 2025</p>
+          <div class="hero-buttons">
+            <button class="btn-secondary" onclick="scrollToSection('couple')">
+              <i class="fas fa-arrow-down"></i> Lihat Detail
+            </button>
+          </div>
+        </div>
+      </div>
+      <div class="scroll-indicator">
+        <div class="scroll-arrow"></div>
+      </div>
+    </section>
+
+    <!-- Couple Section -->
+    <section id="couple" class="couple-section">
+      <div class="container">
+        <div class="section-header scroll-animate">
+          <h2 class="section-title text-reveal">The Happy Couple</h2>
+          <div class="title-underline"></div>
+        </div>
+        <div class="couple-content">
+          <div class="couple-card groom slide-in-left stagger-1">
+            <div class="couple-image card-hover">
+              <img src="me1.jpeg" />
+              <div class="image-overlay">
+                <h3>Yahya NurYanto</h3>
+                <p>Putra dari Bapak Yahman & Ibu Nunuk Rejeki</p>
+              </div>
+            </div>
+          </div>
+          <div class="couple-symbol bounce-in stagger-2">
+            <i class="fas fa-heart"></i>
+          </div>
+          <div class="couple-card bride slide-in-right stagger-3">
+            <div class="couple-image card-hover">
+              <img src="you2.jpeg" />
+              <div class="image-overlay">
+                <h3>Septi Umi Fadilla</h3>
+                <p>Putri dari Bapak Edi Purnomo & Ibu Istantinah</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery-section">
+      <div class="container">
+        <div class="section-header scroll-animate">
+          <h2 class="section-title text-reveal">Our Gallery</h2>
+          <div class="title-underline"></div>
+        </div>
+        <div class="gallery-grid">
+          <div class="gallery-item scale-in stagger-1">
+            <img src="page1.jpeg" alt="Gallery 1" />
+            <div class="gallery-overlay">
+              <i class="fas fa-search-plus"></i>
+            </div>
+          </div>
+          <div class="gallery-item scale-in stagger-2">
+            <img src="page2.jpeg" alt="Gallery 2" />
+            <div class="gallery-overlay">
+              <i class="fas fa-search-plus"></i>
+            </div>
+          </div>
+          <div class="gallery-item scale-in stagger-3">
+            <img src="page3.jpeg" alt="Gallery 3" />
+            <div class="gallery-overlay">
+              <i class="fas fa-search-plus"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Event Details Section -->
+    <section id="event" class="event-section">
+      <div class="container">
+        <div class="section-header scroll-animate">
+          <h2 class="section-title text-reveal">Event Details</h2>
+          <div class="title-underline"></div>
+        </div>
+        <div class="event-timeline">
+          <div class="timeline-item slide-in-left stagger-1">
+            <div class="timeline-icon rotate-in">
+              <i class="fas fa-mosque"></i>
+            </div>
+            <div class="timeline-content fade-in">
+              <h3>Akad Nikah dan Resepsi</h3>
+              <p class="timeline-date">Minggu, 12 oktober 2025</p>
+              <p class="timeline-time">08:15 - Selesai WIB</p>
+              <p class="timeline-location">
+                Jl.Selada II RT.005/011 Gg.Hj Erman No.29C Pondok Cabe Illir
+                Tangerang Selatan.
+              </p>
+              <br />
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d3965.430195833387!2d106.76565667499129!3d-6.338284693651407!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zNsKwMjAnMTcuOCJTIDEwNsKwNDYnMDUuNiJF!5e0!3m2!1sid!2sid!4v1759626396896!5m2!1sid!2sid"
+                width="100%"
+                height="250"
+                style="border: 0"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+              ></iframe>
+            </div>
+          </div>
+          <!-- <div class="timeline-item slide-in-right stagger-2">
+            <div class="timeline-icon rotate-in">
+              <i class="fas fa-utensils"></i>
+            </div>
+            <div class="timeline-content fade-in">
+              <h3>resepsi</h3>
+              <p class="timeline-date">Minggu, 12 Oktober 2025</p>
+              <p class="timeline-time">09:00 - Selesai</p>
+              <p class="timeline-location">
+                Jl.Selada II RT.005/011 Pondok Cabe Illir Gg.Hj Erman No 29C
+              </p>
+            </div>
+          </div> -->
+        </div>
+      </div>
+    </section>
+
+    <section class="ucapan1">
+      <p class="p">
+        Merupakan suatu kebahagiaan dan kehormatan bagi kami apabila
+        Bapak/Ibu/Saudara/i berkenan hadir untuk memberikan doa restu kepada
+        kedua mempelai. Atas kehadiran dan doa restu, kami ucapkan terima kasih.
+        Wassalamu’alaikum Warahmatullahi Wabarakatuh Hormat kami yang
+        berbahagia, Keluarga Besar Yahya NurYanto & Septi Umi Fadilla
+      </p>
+    </section>
+
+    <div class="cardnumber">
+      <h1 class="section-title">Informasi Rekening</h1>
+
+      <div class="cards-wrapper">
+        <!-- Card Bank 1 -->
+        <div class="bank-card">
+          <div class="chip"></div>
+          <div class="bank-logo">BCA</div>
+          <div class="bank-name">Bank Centra Asia</div>
+
+          <div class="account-info">
+            <div class="label">Nomor Rekening</div>
+            <div class="account-number">608-075-2278</div>
+          </div>
+
+          <div class="account-info">
+            <div class="label">Atas Nama</div>
+            <div class="account-holder">YAHYA NURYANTO</div>
+          </div>
+
+          <button class="copy-btn" onclick="copyToClipboard('6080752278')">
+            Salin Nomor
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- RSVP Section -->
+    <section id="rsvp" class="rsvp-section">
+      <div class="container">
+        <div class="section-header scroll-animate">
+          <h2 class="section-title text-reveal">Konfirmasi Kehadiran</h2>
+          <div class="title-underline"></div>
+        </div>
+        <div class="rsvp-form scale-in">
+          <form id="rsvpForm">
+            <div class="form-group fade-in stagger-1">
+              <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="Nama Lengkap"
+                required
+              />
+            </div>
+            <div class="form-group fade-in stagger-2">
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="Email"
+                required
+              />
+            </div>
+            <div class="form-group fade-in stagger-3">
+              <input
+                type="tel"
+                id="phone"
+                name="phone"
+                placeholder="Nomor Telepon"
+                required
+              />
+            </div>
+            <div class="form-group fade-in stagger-4">
+              <select id="attendance" name="attendance" required>
+                <option value="">Konfirmasi Kehadiran</option>
+                <option value="yes">Ya, Saya Akan Hadir</option>
+                <option value="no">Maaf, Saya Tidak Bisa Hadir</option>
+              </select>
+            </div>
+            <div class="form-group fade-in stagger-5">
+              <textarea
+                id="message"
+                name="message"
+                placeholder="Pesan untuk mempelai"
+                rows="4"
+              ></textarea>
+            </div>
+            <button type="submit" class="btn-submit bounce-in">
+              <i class="fas fa-paper-plane"></i> Kirim Konfirmasi
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-text">
+            <h3>Terima Kasih</h3>
+            <p>Atas doa dan restu yang telah diberikan</p>
+          </div>
+          <div class="footer-social">
+            <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>
+            &copy; 2025 Wedding YAHYA/ATOY & DILLA
+            <i class="fas fa-heart"></i>
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Music Player -->
+    <div class="music-player" id="musicPlayer">
+      <div class="music-info">
+        <i class="fas fa-music"></i>
+        <span>Wedding Music</span>
+      </div>
+      <div class="music-controls">
+        <button id="playPauseBtn" onclick="toggleMusic()">
+          <i class="fas fa-pause"></i>
+        </button>
+        <button id="stopBtn" onclick="stopMusic()">
+          <i class="fas fa-stop"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Audio Element -->
+    <audio id="backgroundMusic" loop>
+      <source src="laguakad.mp3" type="audio/mpeg" />
+      <source src="laguakad.mp3" type="audio/wav" />
+    </audio>
+
+    <script src="script.js"></script>
+  </body>
+</html>
